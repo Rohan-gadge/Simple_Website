@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <a href="#home" class="logo">MyPractice</a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <h1>Welcome to Your Practice Site</h1>
+          <p>Learn HTML & CSS by building real, modern components.</p>
+          <a href="#features" class="btn">Explore Features</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="features" class="features-section">
+        <h2 class="section-title">Core Features</h2>
+        <div class="feature-cards">
+          <div class="card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Responsive Layout</h3>
+            <p>Our components adapt seamlessly to any screen size.</p>
+          </div>
+          <div class="card">
+            <i class="fas fa-layer-group"></i>
+            <h3>Flexbox & Grid</h3>
+            <p>Built with powerful and modern CSS layout tools.</p>
+          </div>
+          <div class="card">
+            <i class="fas fa-magic"></i>
+            <h3>Stunning Visuals</h3>
+            <p>Engaging hover effects, transitions, and more.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery-section">
+        <h2 class="section-title">Image Gallery</h2>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="https://picsum.photos/400/300?random=1" alt="Image 1" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/400/300?random=2" alt="Image 2" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/400/300?random=3" alt="Image 3" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/400/300?random=4" alt="Image 4" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/400/300?random=5" alt="Image 5" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/400/300?random=6" alt="Image 6" />
+          </div>
+        </div>
+      </section>
+
+      <section id="blog" class="blog-section">
+        <h2 class="section-title">Latest From Our Blog</h2>
+        <div class="blog-posts">
+          <article class="post">
+            <h3>Mastering Flexbox</h3>
+            <p>A deep dive into creating flexible layouts with ease.</p>
+            <a href="#" class="read-more">Read More</a>
+          </article>
+          <article class="post">
+            <h3>The Power of CSS Grid</h3>
+            <p>Unlock complex two-dimensional designs with CSS Grid.</p>
+            <a href="#" class="read-more">Read More</a>
+          </article>
+          <article class="post">
+            <h3>Smooth CSS Transitions</h3>
+            <p>Add a layer of polish to your UI with simple animations.</p>
+            <a href="#" class="read-more">Read More</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        <form action="#" method="post" class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 MyPractice. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
